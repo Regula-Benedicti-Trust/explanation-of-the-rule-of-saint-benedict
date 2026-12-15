@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the exact edition using the version DOI."
+title: "Explanation of the Rule of Saint Benedict"
+authors:
+  - name: "Hildegard of Bingen"
+type: dataset
+version: "1.0"
+date-released: "2026-12-07"
+doi: "10.5281/zenodo.24950514"
+url: "https://regulabenedicti.org/library/hildegard/v1.0/"
+license: CC-BY-4.0
+preferred-citation:
+  type: book
+  title: "Explanation of the Rule of Saint Benedict"
+  authors:
+    - name: "Hildegard of Bingen"
+  editors:
+    - family-names: Junyor
+      given-names: Brian
+  publisher:
+    name: "Regula Benedicti Trust"
+  year: 2026
+  edition: "1.0"
+  doi: "10.5281/zenodo.24950514"
+  url: "https://regulabenedicti.org/library/hildegard/v1.0/"
