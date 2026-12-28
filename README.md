@@ -1,7 +1,9 @@
 # Explanation of the Rule of Saint Benedict
 
-Hildegard of Bingen. Explanation of the Rule of Saint Benedict. Edited by Brian Junyor. Regula Benedicti Trust, version 1.0, December 7, 2026. https://regulabenedicti.org/library/hildegard/v1.0/ https://doi.org/10.5281/zenodo.24950514
+A Modern English Translation with Latin Source Texts
 
-The new English translation, editorial transcription, and notes are licensed under CC BY 4.0. The historical Latin is in the public domain.
+Hildegard of Bingen. *Explanation of the Rule of Saint Benedict*. Edited by Brian Junyor. Regula Benedicti Trust, version 1.2.
 
-[Library edition](https://regulabenedicti.org/library/hildegard/v1.0/) · [Version DOI](https://doi.org/10.5281/zenodo.24950514)
+[Library edition](https://regulabenedicti.org/library/hildegard/v1.2/) · [Version DOI](https://doi.org/10.5281/zenodo.25725235)
+
+The English translation, notes and editorial matter are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The historical Latin is in the public domain.
