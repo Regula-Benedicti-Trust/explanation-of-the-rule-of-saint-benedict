@@ -4,9 +4,10 @@ title: "Explanation of the Rule of Saint Benedict: A Modern English Translation 
 type: dataset
 authors:
   - name: "Hildegard of Bingen"
-version: "1.2"
-doi: "10.5281/zenodo.25725235"
-url: "https://regulabenedicti.org/library/hildegard/v1.2/"
+version: "1.2.1"
+date-released: "2026-12-28"
+doi: "10.5281/zenodo.25726218"
+url: "https://regulabenedicti.org/library/hildegard/v1.2.1/"
 license: CC-BY-4.0
 preferred-citation:
   type: book
@@ -23,6 +24,7 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0007-1068-8119"
   publisher:
     name: "Regula Benedicti Trust"
-  edition: "1.2"
-  doi: "10.5281/zenodo.25725235"
-  url: "https://regulabenedicti.org/library/hildegard/v1.2/"
+  edition: "1.2.1"
+  doi: "10.5281/zenodo.25726218"
+  isbn: "979-8-955526-13-3"
+  url: "https://regulabenedicti.org/library/hildegard/v1.2.1/"
